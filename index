@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Talentos Ágiles Consultoría | Inicio</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Montserrat', 'sans-serif'],
+                    },
+                    colors: {
+                        marino: '#082B56',
+                        cian: '#00AEEF',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Animaciones para el Hero */
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        .animate-float { animation: float 6s ease-in-out infinite; }
+        .animate-float-delayed { animation: float 6s ease-in-out 3s infinite; }
+        
+        /* Desplazamiento suave para los enlaces del menú */
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="font-sans antialiased text-gray-700 bg-white">
+
+    <!-- HEADER / NAVEGACIÓN FIJA -->
+    <header class="fixed w-full top-0 z-50 bg-marino/95 backdrop-blur-md border-b border-white/10">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <!-- Logotipo -->
+            <div class="text-white font-bold text-xl tracking-wide flex items-center gap-2">
+                <div class="w-8 h-8 bg-cian rounded-sm flex items-center justify-center">
+                    <span class="text-marino font-extrabold text-lg">TA</span>
+                </div>
+                <span>Talentos Ágiles</span>
+            </div>
+            
+            <!-- Menú Desktop -->
+            <nav class="hidden md:flex space-x-8 text-sm font-medium text-gray-300">
+                <a href="#inicio" class="text-white hover:text-cian transition">Inicio</a>
+                <a href="#dolor" class="hover:text-cian transition">Desafío</a>
+                <a href="#pilares" class="hover:text-cian transition">Servicios</a>
+                <a href="#metodologia" class="hover:text-cian transition">Metodología</a>
+                <a href="#resultados" class="hover:text-cian transition">Resultados</a>
+            </nav>
+            
+            <!-- CTA Header -->
+            <div class="hidden md:block">
+                <a href="#contacto" class="px-5 py-2.5 text-sm font-semibold text-white border border-cian rounded-md hover:bg-cian hover:text-marino transition duration-300">
+                    Contacto
+                </a>
+            </div>
+
+            <!-- Botón Hamburguesa Móvil -->
+            <button class="md:hidden text-white">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- 1. HERO SECTION -->
+    <section id="inicio" class="relative bg-marino min-h-screen flex items-center pt-24 pb-16 overflow-hidden">
+        <!-- Elementos decorativos de fondo -->
+        <div class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGRlZnM+PHBhdHRlcm4gaWQ9ImdyaWQiIHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCIgcGF0dGVyblVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHBhdGggZD0iTSAwIDEwIEwgNDAgMTAgTSAxMCAwIEwgMTAgNDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwwLjA1KSIgc3Ryb2tlLXdpZHRoPSIxIi8+PC9wYXR0ZXJuPjwvZGVmcz48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ1cmwoI2dyaWQpIi8+PC9zdmc+')] opacity-50"></div>
+        <div class="absolute top-1/4 right-0 w-96 h-96 bg-cian rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-pulse"></div>
+
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <!-- Copy y CTA -->
+                <div class="text-left">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/20 text-cian text-xs font-semibold uppercase tracking-widest mb-6">
+                        <span class="w-2 h-2 rounded-full bg-cian animate-ping"></span>
+                        Consultoría Estratégica
+                    </div>
+                    
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-white leading-[1.15] mb-6">
+                        Tu cultura organizacional es el <span class="text-transparent bg-clip-text bg-gradient-to-r from-cian to-blue-400">sistema operativo</span> del negocio.
+                    </h1>
+                    
+                    <p class="text-lg md:text-xl text-gray-300 mb-10 leading-relaxed font-light max-w-xl">
+                        Transformamos organizaciones en sistemas de alto desempeño. Alineamos personas, procesos y estrategia con la rigurosidad de la ingeniería y la objetividad de un socio externo.
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4 mb-12">
+                        <a href="#contacto" class="flex justify-center items-center bg-cian hover:bg-opacity-90 text-white font-bold py-4 px-8 rounded-lg transition duration-300 shadow-[0_0_20px_rgba(0,174,239,0.3)] transform hover:-translate-y-1">
+                            Solicita un Diagnóstico Sin Costo
+                        </a>
+                    </div>
+
+                    <!-- Trust Badges -->
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 pt-8 border-t border-white/10">
+                        <div class="flex items-center gap-3">
+                            <div class="flex-shrink-0 w-8 h-8 rounded-full bg-white/5 flex items-center justify-center text-cian">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
+                            </div>
+                            <span class="text-xs text-gray-400 font-medium leading-tight">Data Dura<br>y Evidencia</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="flex-shrink-0 w-8 h-8 rounded-full bg-white/5 flex items-center justify-center text-cian">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            </div>
+                            <span class="text-xs text-gray-400 font-medium leading-tight">ADN de<br>Ingeniería</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="flex-shrink-0 w-8 h-8 rounded-full bg-white/5 flex items-center justify-center text-cian">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
+                            </div>
+                            <span class="text-xs text-gray-400 font-medium leading-tight">Confidencialidad<br>Absoluta</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Visual Abstracto de "Sistema" -->
+                <div class="hidden lg:block relative h-[500px] w-full">
+                    <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-full max-w-md bg-white/5 backdrop-blur-xl border border-white/20 rounded-2xl p-6 shadow-2xl z-20 animate-float">
+                        <div class="flex justify-between items-center mb-6 border-b border-white/10 pb-4">
+                            <span class="text-white font-semibold text-sm">Salud Organizacional (eNPS)</span>
+                            <span class="text-cian font-bold text-xl">+30 pts</span>
+                        </div>
+                        <div class="space-y-4">
+                            <div>
+                                <div class="flex justify-between text-xs text-gray-400 mb-1">
+                                    <span>Liderazgo</span><span>92%</span>
+                                </div>
+                                <div class="w-full bg-white/10 rounded-full h-1.5"><div class="bg-cian h-1.5 rounded-full" style="width: 92%"></div></div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between text-xs text-gray-400 mb-1">
+                                    <span>Retención de Talento</span><span>85%</span>
+                                </div>
+                                <div class="w-full bg-white/10 rounded-full h-1.5"><div class="bg-blue-400 h-1.5 rounded-full" style="width: 85%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tarjetas flotantes secundarias -->
+                    <div class="absolute top-10 right-0 bg-marino border border-cian/30 p-4 rounded-xl shadow-xl z-30 animate-float-delayed flex items-center gap-4">
+                        <div class="w-10 h-10 rounded-full bg-cian/20 flex items-center justify-center text-cian">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path></svg>
+                        </div>
+                        <div>
+                            <p class="text-xs text-gray-400">Productividad</p>
+                            <p class="text-white font-bold text-lg">+12%</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Nodos SVG -->
+                    <svg class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] z-10" viewBox="0 0 400 400">
+                        <circle cx="200" cy="200" r="150" fill="none" stroke="rgba(0,174,239,0.1)" stroke-width="1" stroke-dasharray="4 4" />
+                        <circle cx="200" cy="200" r="100" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. EL DOLOR Y EL IMPACTO -->
+    <section id="dolor" class="py-20 lg:py-24 bg-white">
+        <div class="container mx-auto px-6 max-w-5xl text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-marino mb-6">El verdadero costo de no transformar tu cultura</h2>
+            <p class="text-lg text-gray-600 mb-16 max-w-3xl mx-auto">
+                Invertir en tecnología y procesos sin tocar la cultura es como actualizar el software sin revisar el hardware. El sistema se sobrecalienta y el rendimiento cae. Como consultores externos, vemos lo que las áreas internas normalizan.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-left">
+                <!-- Dolor 1 -->
+                <div class="p-8 rounded-xl bg-gray-50 border border-gray-100 hover:shadow-lg transition">
+                    <div class="w-12 h-12 bg-cian/10 rounded-lg flex items-center justify-center text-cian mb-6">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-marino mb-3">Alta rotación no planificada</h3>
+                    <p class="text-gray-600 text-sm"><strong>Impacto:</strong> Fuga de capital constante y costos exponenciales de curva de aprendizaje operativo que merman la rentabilidad mensual.</p>
+                </div>
+                <!-- Dolor 2 -->
+                <div class="p-8 rounded-xl bg-gray-50 border border-gray-100 hover:shadow-lg transition">
+                    <div class="w-12 h-12 bg-cian/10 rounded-lg flex items-center justify-center text-cian mb-6">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-marino mb-3">Liderazgo reactivo</h3>
+                    <p class="text-gray-600 text-sm"><strong>Impacto:</strong> Pérdida de productividad (hasta 1.5 días por semana) apagando incendios en lugar de prevenir cuellos de botella y gestionar mejoras.</p>
+                </div>
+                <!-- Dolor 3 -->
+                <div class="p-8 rounded-xl bg-gray-50 border border-gray-100 hover:shadow-lg transition">
+                    <div class="w-12 h-12 bg-cian/10 rounded-lg flex items-center justify-center text-cian mb-6">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-marino mb-3">Silos departamentales</h3>
+                    <p class="text-gray-600 text-sm"><strong>Impacto:</strong> Fricción interna severa que duplica esfuerzos, retrasa la entrega al cliente y erosiona silenciosamente el EBITDA de la empresa.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. EL DIFERENCIADOR (Ingeniería y Propósito) -->
+    <section class="py-20 bg-slate-50 border-y border-gray-200">
+        <div class="container mx-auto px-6 max-w-4xl text-center">
+            <h2 class="text-3xl font-bold text-marino mb-8">El Equilibrio Perfecto: Ingeniería y Propósito</h2>
+            <blockquote class="border-l-4 border-cian pl-6 py-2 mx-auto text-left max-w-3xl">
+                <p class="text-xl text-gray-700 leading-relaxed font-medium">
+                    Diseñamos organizaciones preparadas para escalar. Aplicamos la disciplina de la ingeniería industrial para que la cultura sea tan confiable como un proceso productivo, con un objetivo central: <span class="text-marino font-bold">estructurar el entorno adecuado para que cada talento encuentre su porqué y libere su máximo potencial.</span>
+                </p>
+            </blockquote>
+        </div>
+    </section>
+
+    <!-- 4. PILARES ESTRATÉGICOS -->
+    <section id="pilares" class="py-20 lg:py-24 bg-white">
+        <div class="container mx-auto px-6 max-w-6xl">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-marino mb-4">Donde el talento se convierte en ventaja competitiva</h2>
+                <p class="text-lg text-gray-600">No somos un área de RH externa. Construimos sistemas culturales que generan resultados.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Pilar 1: Arquitectura Cultural -->
+                <div class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-shadow border border-gray-100">
+                    <div class="w-14 h-14 bg-marino rounded-full flex items-center justify-center mb-6 shadow-md shadow-marino/20">
+                        <svg class="w-8 h-8 text-cian" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2a9.96 9.96 0 00-3.3 1.1l-1-1.7a1 1 0 00-1.3-.4l-2.6 1.5a1 1 0 00-.4 1.3l1 1.7A9.96 9.96 0 003.1 9l-2-.3a1 1 0 00-1.1.9v3a1 1 0 00.9 1l2 .3c.2 1.2.6 2.4 1.1 3.4l-1 1.8a1 1 0 00.4 1.3l2.6 1.5a1 1 0 001.3-.4l1-1.8c1 .6 2.1 1 3.3 1.1l.3 2a1 1 0 001 .9h3a1 1 0 001-.9l.3-2c1.2-.2 2.4-.6 3.4-1.1l1.8 1a1 1 0 001.3-.4l1.5-2.6a1 1 0 00-.4-1.3l-1.8-1c.5-1 .9-2.1 1.1-3.3l2-.3a1 1 0 00.9-1v-3a1 1 0 00-.9-1l-2-.3c-.2-1.2-.6-2.4-1.1-3.4l1-1.8a1 1 0 00-.4-1.3l-2.6-1.5a1 1 0 00-1.3.4l-1 1.8A9.96 9.96 0 0015 3.1l-.3-2a1 1 0 00-1-.9h-3a1 1 0 00-1 .9l-.3 2z"/>
+                            <circle cx="12" cy="10" r="2.5"/>
+                            <path d="M7.5 17c0-2.5 2-4.5 4.5-4.5h0c2.5 0 4.5 2 4.5 4.5"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-marino mb-4">Arquitectura Cultural</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-4">Modelos culturales alineados a la estrategia de negocio, con indicadores de gestión y planes de evolución estructurados.</p>
+                    <p class="text-cian font-semibold text-sm">"Miramos tu organización desde afuera con lentes de ingenieros."</p>
+                </div>
+                
+                <!-- Pilar 2: Liderazgo de Alto Impacto -->
+                <div class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-shadow border border-gray-100">
+                    <div class="w-14 h-14 bg-marino rounded-full flex items-center justify-center mb-6 shadow-md shadow-marino/20">
+                        <svg class="w-8 h-8 text-cian" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M3 3v18h18"/>
+                            <path d="M7 16l4-4 3 3 7-7"/>
+                            <path d="M17 8h4v4"/>
+                            <circle cx="21" cy="8" r="1.5" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-marino mb-4">Liderazgo de Alto Impacto</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-4">Desarrollo de líderes que movilizan personas, toman decisiones con datos y gestionan el cambio sin improvisación.</p>
+                    <p class="text-cian font-semibold text-sm">"Desarrollamos líderes con la misma precisión que un proceso industrial."</p>
+                </div>
+                
+                <!-- Pilar 3: Employee Experience (EX) -->
+                <div class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-shadow border border-gray-100">
+                    <div class="w-14 h-14 bg-marino rounded-full flex items-center justify-center mb-6 shadow-md shadow-marino/20">
+                        <svg class="w-8 h-8 text-cian" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                            <circle cx="12" cy="11" r="3"/>
+                            <path d="M12 14v3"/>
+                            <path d="M9.5 9.5l-1.5-1.5"/>
+                            <path d="M14.5 9.5l1.5-1.5"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-marino mb-4">Employee Experience (EX)</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-4">Diseño de experiencias integrales (onboarding, desarrollo, reconocimiento) que elevan el compromiso y retienen talento crítico.</p>
+                    <p class="text-cian font-semibold text-sm">"Diseñamos la experiencia con journey maps y datos duros."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. METODOLOGÍA -->
+    <section id="metodologia" class="py-20 lg:py-24 bg-marino text-white">
+        <div class="container mx-auto px-6 max-w-5xl">
+            <h2 class="text-3xl md:text-4xl font-bold text-white mb-16 text-center">Nuestra Metodología (ADN de Ingeniería)</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <!-- Fase 1 -->
+                <div class="relative bg-white/10 p-8 rounded-xl border border-white/20 hover:bg-white/20 transition duration-300">
+                    <span class="text-cian text-5xl font-black opacity-30 absolute top-4 right-6">01</span>
+                    <h3 class="text-xl font-bold mb-4 relative z-10">Auditoría Organizacional</h3>
+                    <ul class="text-gray-300 text-sm leading-relaxed space-y-2 relative z-10">
+                        <li>• Evaluación de cultura, liderazgo y clima con data dura.</li>
+                        <li>• Benchmarks internos y estándares industriales.</li>
+                        <li>• Identificación de brechas críticas ocultas en la operación.</li>
+                    </ul>
+                </div>
+                <!-- Fase 2 -->
+                <div class="relative bg-white/10 p-8 rounded-xl border border-white/20 hover:bg-white/20 transition duration-300">
+                    <span class="text-cian text-5xl font-black opacity-30 absolute top-4 right-6">02</span>
+                    <h3 class="text-xl font-bold mb-4 relative z-10">Diseño Estratégico</h3>
+                    <ul class="text-gray-300 text-sm leading-relaxed space-y-2 relative z-10">
+                        <li>• Modelo cultural objetivo.</li>
+                        <li>• Hoja de ruta estructurada con hitos, responsables y recursos.</li>
+                        <li>• Definición de KPIs de transformación alineados al negocio.</li>
+                    </ul>
+                </div>
+                <!-- Fase 3 -->
+                <div class="relative bg-white/10 p-8 rounded-xl border border-white/20 hover:bg-white/20 transition duration-300">
+                    <span class="text-cian text-5xl font-black opacity-30 absolute top-4 right-6">03</span>
+                    <h3 class="text-xl font-bold mb-4 relative z-10">Implementación Industrial-Humana</h3>
+                    <ul class="text-gray-300 text-sm leading-relaxed space-y-2 relative z-10">
+                        <li>• Conversión de estrategia en hábitos y sistemas de gestión.</li>
+                        <li>• Acompañamiento en ejecución con medición continua.</li>
+                        <li>• Ajustes ágiles y en tiempo real.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. RESULTADOS Y CASOS DE ÉXITO -->
+    <section id="resultados" class="py-20 lg:py-24 bg-white">
+        <div class="container mx-auto px-6 max-w-6xl">
+            <h2 class="text-3xl md:text-4xl font-bold text-marino text-center mb-16">Resultados que impactan al negocio</h2>
+            
+            <!-- Métricas -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center mb-20">
+                <div>
+                    <p class="text-5xl font-extrabold text-cian mb-2">-18%</p>
+                    <p class="text-marino font-semibold text-sm">Reducción de Rotación<br><span class="text-gray-500 font-normal text-xs">(Promedio en 12 meses)</span></p>
+                </div>
+                <div>
+                    <p class="text-5xl font-extrabold text-cian mb-2">+30</p>
+                    <p class="text-marino font-semibold text-sm">Puntos de eNPS<br><span class="text-gray-500 font-normal text-xs">(En proyectos integrales)</span></p>
+                </div>
+                <div>
+                    <p class="text-5xl font-extrabold text-cian mb-2">+12%</p>
+                    <p class="text-marino font-semibold text-sm">Mejora de Productividad<br><span class="text-gray-500 font-normal text-xs">(Por colaborador)</span></p>
+                </div>
+                <div>
+                    <p class="text-5xl font-extrabold text-cian mb-2">-40%</p>
+                    <p class="text-marino font-semibold text-sm">Fuga de Talento<br><span class="text-gray-500 font-normal text-xs">(Retención de conocimiento clave)</span></p>
+                </div>
+            </div>
+
+            <!-- Testimonios Anonimizados -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+                <div class="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
+                    <div class="text-cian opacity-20 absolute top-4 left-4"><svg class="w-12 h-12" fill="currentColor" viewBox="0 0 32 32"><path d="M10 8c-3.3 0-6 2.7-6 6v10h10V14H8c0-2.2 1.8-4 4-4V8zm16 0c-3.3 0-6 2.7-6 6v10h10V14h-6c0-2.2 1.8-4 4-4V8z"></path></svg></div>
+                    <p class="text-gray-600 text-sm relative z-10 italic mb-6">"En solo 12 meses, logramos reducir la rotación en un 18% y aumentar el eNPS en 30 puntos, transformando por completo la dinámica operativa y reduciendo los costos ocultos de contratación."</p>
+                    <div class="flex items-center gap-3 relative z-10 border-t border-gray-200 pt-4">
+                        <div class="w-10 h-10 bg-marino rounded-full flex items-center justify-center text-white"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg></div>
+                        <div>
+                            <p class="font-bold text-marino text-sm">Director de Operaciones</p>
+                            <p class="text-xs text-gray-500">Industria Metalmecánica</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
+                    <div class="text-cian opacity-20 absolute top-4 left-4"><svg class="w-12 h-12" fill="currentColor" viewBox="0 0 32 32"><path d="M10 8c-3.3 0-6 2.7-6 6v10h10V14H8c0-2.2 1.8-4 4-4V8zm16 0c-3.3 0-6 2.7-6 6v10h10V14h-6c0-2.2 1.8-4 4-4V8z"></path></svg></div>
+                    <p class="text-gray-600 text-sm relative z-10 italic mb-6">"Dejamos de apagar incendios diarios. Talentos Ágiles instaló sistemas culturales medibles que permitieron a nuestro liderazgo enfocarse en la estrategia y la retención."</p>
+                    <div class="flex items-center gap-3 relative z-10 border-t border-gray-200 pt-4">
+                        <div class="w-10 h-10 bg-marino rounded-full flex items-center justify-center text-white"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg></div>
+                        <div>
+                            <p class="font-bold text-marino text-sm">CEO / Director General</p>
+                            <p class="text-xs text-gray-500">Sector Tecnológico</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <p class="text-center text-xs text-gray-400 mt-8">(Todos los datos provienen de proyectos reales, presentados de forma agregada y anonimizada por estricta confidencialidad).</p>
+        </div>
+    </section>
+
+    <!-- 7. SECTORES & CTA / LEAD MAGNET -->
+    <section id="contacto" class="py-20 lg:py-24 bg-gray-50 border-t border-gray-200">
+        <div class="container mx-auto px-6 max-w-4xl text-center">
+            
+            <div class="flex flex-wrap justify-center gap-4 mb-16">
+                <span class="px-4 py-2 bg-white rounded-full shadow-sm text-sm font-medium text-marino border border-gray-200">🏭 Manufactura</span>
+                <span class="px-4 py-2 bg-white rounded-full shadow-sm text-sm font-medium text-marino border border-gray-200">💻 Tecnología</span>
+                <span class="px-4 py-2 bg-white rounded-full shadow-sm text-sm font-medium text-marino border border-gray-200">📦 Logística</span>
+                <span class="px-4 py-2 bg-white rounded-full shadow-sm text-sm font-medium text-marino border border-gray-200">💰 Servicios Financieros</span>
+            </div>
+
+            <div class="bg-white p-10 md:p-16 rounded-2xl shadow-xl border border-gray-100 text-center">
+                <h3 class="text-2xl md:text-3xl font-bold text-marino mb-4">¿Tu organización está preparada para el siguiente nivel?</h3>
+                <p class="text-gray-600 mb-8 max-w-2xl mx-auto">Recibe un análisis preliminar de tu situación actual y recomendaciones de alto valor, con la objetividad que solo una firma externa especializada puede ofrecer.</p>
+                
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="#" class="inline-block bg-cian hover:bg-opacity-90 text-white font-bold py-4 px-8 rounded-lg transition duration-300 shadow-lg shadow-cyan-500/30 transform hover:-translate-y-1">
+                        Agenda Sesión Estratégica
+                    </a>
+                    <a href="#" class="inline-block bg-white border-2 border-marino text-marino hover:bg-marino hover:text-white font-bold py-4 px-8 rounded-lg transition duration-300">
+                        Descargar Checklist de Diagnóstico
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. FOOTER -->
+    <footer class="bg-gray-900 text-gray-400 py-12 border-t border-gray-800">
+        <div class="container mx-auto px-6 max-w-6xl flex flex-col md:flex-row justify-between items-center md:items-start gap-8">
+            
+            <!-- Marca -->
+            <div class="text-center md:text-left">
+                <div class="text-white font-bold text-xl tracking-wide flex items-center justify-center md:justify-start gap-2 mb-4">
+                    <div class="w-8 h-8 bg-cian rounded-sm flex items-center justify-center">
+                        <span class="text-gray-900 font-extrabold text-lg">TA</span>
+                    </div>
+                    <span>Talentos Ágiles</span>
+                </div>
+                <p class="text-sm max-w-xs">Consultoría Estratégica en Capital Humano y Cultura Organizacional.</p>
+            </div>
+            
+            <!-- Confidencialidad -->
+            <div class="max-w-md text-center md:text-left border-l-0 md:border-l border-gray-700 md:pl-8">
+                <h4 class="text-white font-semibold mb-2">Compromiso de Discreción</h4>
+                <p class="text-xs leading-relaxed">"Trabajamos bajo estrictos acuerdos de confidencialidad. Nuestros casos de éxito se presentan con el rigor y la discreción que exige la consultoría ejecutiva."</p>
+            </div>
+
+            <!-- Redes / Legal -->
+            <div class="text-center md:text-right">
+                <div class="flex justify-center md:justify-end gap-4 mb-4">
+                    <a href="https://www.linkedin.com/in/jorgetroncosol" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-cian transition">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                    </a>
+                </div>
+                <p class="text-xs">&copy; 2026 Talentos Ágiles Consultoría.<br>Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
